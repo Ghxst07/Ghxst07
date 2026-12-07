@@ -3,10 +3,9 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · ghxst07</sub></p>
+<p><sub>ghxst07</sub></p>
 <h1>Arindol Sarkar</h1>
-<h2>Backend or systems engineer</h2>
-<p>golang/ ml dev</p>
+<h2>Backend & ML Engineer/Researcher</h2>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in West Bengal, India</sub></p>
 <p><a href="https://github.com/ghxst07">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/arind0l">X</a></p>
@@ -18,11 +17,10 @@
 </table>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Jupyter Notebook · Java · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend & ML Engineer · Jupyter Notebook · Java · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 1 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>97 contributions · 19 active days</p></td>
 </tr>
